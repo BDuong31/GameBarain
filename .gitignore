@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Build directories
+build/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Build outputs
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# IDE/editor
+.idea/
+.vs/
+*.vcxproj*
+*.sln
+*.user
+*.userprefs
+*.suo
+*.swp
+*.swo
+
+# VSCode local workspace data
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
